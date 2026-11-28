@@ -78,7 +78,6 @@ def load_krishna_documents():
     # Convert each story into a LangChain Document
     for story in stories:
 
-
         content = f"""
 Title: {story['title']}
 
