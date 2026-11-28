@@ -74,7 +74,6 @@ def load_krishna_documents():
     stories = data.get("stories", data.get("documents", []))
 
 
-
     documents = []
 
     # Convert each story into a LangChain Document
