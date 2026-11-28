@@ -69,6 +69,7 @@ def load_krishna_documents():
 
     # Load JSON data
     with open(json_path, "r", encoding="utf-8") as file:
+        
         data = json.load(file)
 
     stories = data.get("stories", data.get("documents", []))
