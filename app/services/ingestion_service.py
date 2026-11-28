@@ -72,7 +72,6 @@ def load_krishna_documents():
         data = json.load(file)
 
     stories = data.get("stories", data.get("documents", []))
-    
 
     documents = []
 
