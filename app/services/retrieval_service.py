@@ -105,7 +105,7 @@ def get_vector_store():
             str(FAISS_PATH),
         
             _embedding_model,
-            
+        
             allow_dangerous_deserialization=True
         )
 
