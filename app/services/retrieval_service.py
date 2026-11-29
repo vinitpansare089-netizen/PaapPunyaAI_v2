@@ -103,7 +103,6 @@ def get_vector_store():
 
         _vector_store = FAISS.load_local(
             str(FAISS_PATH),
-
             _embedding_model,
             allow_dangerous_deserialization=True
         )
