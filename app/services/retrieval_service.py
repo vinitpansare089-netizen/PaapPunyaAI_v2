@@ -108,7 +108,6 @@ def get_vector_store():
             allow_dangerous_deserialization=True
         )
 
-
     return _vector_store
 
 
