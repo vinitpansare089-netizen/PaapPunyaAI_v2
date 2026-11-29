@@ -110,6 +110,7 @@ def get_vector_store():
     return _vector_store
 
 
+
 def create_krishna_vector_store():
 
     global _vector_store
