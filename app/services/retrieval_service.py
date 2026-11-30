@@ -91,7 +91,7 @@ def get_vector_store():
     # Load embedding model only once
     if _embedding_model is None:
         _embedding_model = get_embedding_model()
-        
+    
 
     # Load FAISS index only once
     if _vector_store is None:
