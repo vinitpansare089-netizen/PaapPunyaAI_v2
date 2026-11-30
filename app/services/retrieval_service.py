@@ -94,7 +94,7 @@ def get_vector_store():
 
     # Load FAISS index only once
     if _vector_store is None:
-        
+    
 
         if not FAISS_PATH.exists():
             raise FileNotFoundError(
