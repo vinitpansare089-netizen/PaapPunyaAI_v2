@@ -99,7 +99,7 @@ def get_vector_store():
             raise FileNotFoundError(
                 "FAISS index not found. "
                 "Run create_krishna_vector_store() first."
-                
+            
             )
 
         _vector_store = FAISS.load_local(
