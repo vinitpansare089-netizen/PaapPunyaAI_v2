@@ -97,7 +97,6 @@ def get_vector_store():
 
         if not FAISS_PATH.exists():
             raise FileNotFoundError(
-
                 "FAISS index not found. "
                 "Run create_krishna_vector_store() first."
             )
