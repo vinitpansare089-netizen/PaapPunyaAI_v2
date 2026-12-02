@@ -18,7 +18,6 @@ passed = 0
 for index, (question, expected_relevant) in enumerate(test_cases, 1):
 
     print("\n" + "=" * 65)
-    =
     print(f"TEST {index}: {question}")
 
     start = time.perf_counter()
