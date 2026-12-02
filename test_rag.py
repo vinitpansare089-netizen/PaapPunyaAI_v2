@@ -22,7 +22,6 @@ for index, (question, expected_relevant) in enumerate(test_cases, 1):
 
     start = time.perf_counter()
 
-
     try:
         response = get_krishna_response(question)
 
