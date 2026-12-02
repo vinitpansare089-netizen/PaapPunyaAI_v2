@@ -13,6 +13,7 @@ test_cases = [
     ("What are black holes?", False),
 ]
 
+
 passed = 0
 
 for index, (question, expected_relevant) in enumerate(test_cases, 1):
