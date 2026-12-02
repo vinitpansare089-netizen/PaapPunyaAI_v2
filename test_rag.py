@@ -21,7 +21,7 @@ for index, (question, expected_relevant) in enumerate(test_cases, 1):
     print(f"TEST {index}: {question}")
 
     start = time.perf_counter()
-    
+
 
     try:
         response = get_krishna_response(question)
