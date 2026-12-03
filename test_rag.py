@@ -30,7 +30,6 @@ for index, (question, expected_relevant) in enumerate(test_cases, 1):
 
         success = actual_relevant == expected_relevant
 
-
         if success:
             passed += 1
 
