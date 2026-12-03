@@ -24,7 +24,6 @@ for index, (question, expected_relevant) in enumerate(test_cases, 1):
 
     try:
 
-
         response = get_krishna_response(question)
 
         sources = response.get("sources", [])
