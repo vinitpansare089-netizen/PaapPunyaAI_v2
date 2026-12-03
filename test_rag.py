@@ -32,6 +32,7 @@ for index, (question, expected_relevant) in enumerate(test_cases, 1):
 
         if success:
             passed += 1
+            
 
         print("Expected:", "Relevant" if expected_relevant else "Fallback")
         print("Actual:", "Relevant" if actual_relevant else "Fallback")
