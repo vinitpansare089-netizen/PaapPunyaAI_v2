@@ -29,6 +29,7 @@ for index, (question, expected_relevant) in enumerate(test_cases, 1):
         actual_relevant = bool(sources)
 
         success = actual_relevant == expected_relevant
+        
 
         if success:
             passed += 1
