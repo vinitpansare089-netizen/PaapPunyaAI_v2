@@ -26,7 +26,7 @@ for index, (question, expected_relevant) in enumerate(test_cases, 1):
         response = get_krishna_response(question)
 
         sources = response.get("sources", [])
-        
+    
         actual_relevant = bool(sources)
 
         success = actual_relevant == expected_relevant
