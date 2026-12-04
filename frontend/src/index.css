@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Segoe UI", sans-serif;
+  color: #e5e7eb;
+  background: #080d19;
+  font-synthesis: none;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+button:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #d9b36a;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #d9b36a;
+  color: #080d19;
+}
