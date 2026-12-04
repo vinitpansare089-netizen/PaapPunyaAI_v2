@@ -1,13 +1,70 @@
-
+# ==============================
+# Python
+# ==============================
 .venv/
+venv/
+env/
 __pycache__/
 *.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
+# ==============================
+# Environment Variables & Secrets
+# ==============================
 .env
+.env.*
+!.env.example
 
+# ==============================
+# FAISS Vector Store
+# ==============================
 vector_store/
 *.faiss
 *.pkl
 
-.pytest_cache/
+# ==============================
+# React / Node.js / Vite
+# ==============================
+node_modules/
+dist/
+build/
+.vite/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================
+# Deployment
+# ==============================
+.vercel/
+.netlify/
+
+# ==============================
+# IDE & Editors
+# ==============================
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Logs & Temporary Files
+# ==============================
+*.log
+*.tmp
+*.temp
+logs/
